@@ -97,3 +97,6 @@ The manifest includes SHA-256 for integrity checking — **it is not an independ
 ## Public materials
 
 This repository contains only application binaries, release descriptions, exported 3D models, CAD renderings, concept illustrations and instructions. CAD and firmware source code, personal information and contact details are not published.
+
+
+[Four seasonal backgrounds and independent animated rain, snow and fog layers](visual-previews/README.md) — visual previews of a future rendering fix (not a firmware release).
