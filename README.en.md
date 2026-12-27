@@ -14,7 +14,7 @@
 
 *AI-generated concept visualization based on the actual DEMO v1.6 interface, not a photograph of a completed installation. Two probes on the supply and return pipes are a proposed future configuration.*
 
-[Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v19-beta)
+[Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v20-beta)
 
 ## Why THERMO
 
@@ -74,11 +74,12 @@ A printable 114 × 88 mm enclosure with a marked rotary ring and a hidden remova
 
 STL geometry has been checked programmatically. Physical clearances, encoder and button mechanics, and the durability of moving parts have not been tested. Start with a trial sector and dry fit; the serviceable removable-retainer version is preferred.
 
-## Firmware v1.9 beta
+## Firmware v2.0 beta
 
-**Beta test release. Not recommended for installation outside controlled testing.** Red/amber visual alarm, short reversible meter/weather transition, 16 synthetic demonstration dioramas, three autumn stages and original seasonal weather pixel art with Open-Meteo model data. Manual approximate coordinates or opt-in IP geolocation; weather is off by default. Stable and test channels with explicit BETA confirmation. No stable release exists yet.
+**Beta test release. Not recommended for installation outside controlled testing.** Version 2.0 adds persistent LCD rotation (0°/90°/180°/270°), a clear gap between cloud and tree, seasonal flowers and a rake. Red/amber visual alarm, short reversible meter/weather transition, 16 synthetic demonstration dioramas, three autumn stages and original seasonal weather pixel art with Open-Meteo model data. Manual approximate coordinates or opt-in IP geolocation; weather is off by default. Stable and test channels with explicit BETA confirmation. No stable release exists yet.
 
-- [BIN v1.9 beta](v1.9/Thermo_DEMO_v1_9_application.bin) · [v1.9 beta release notes](v1.9/README.md) · [test channel manifest](manifest.json)
+- [BIN v2.0 beta](v2.0/Thermo_DEMO_v2_0_application.bin) · [v2.0 beta release notes](v2.0/README.md) · [test channel manifest](manifest.json)
+- Archive: [BIN v1.9 beta](v1.9/Thermo_DEMO_v1_9_application.bin) · [v1.9 beta release notes](v1.9/README.md) 
 - Archive: [BIN v1.8 beta](v1.8/Thermo_DEMO_v1_8_application.bin) · [notes](v1.8/README.md).
 - Archive: [BIN v1.7 beta](v1.7/Thermo_DEMO_v1_7_application.bin) · [notes](v1.7/README.md).
 - Archive: [BIN v1.5](v1.5/Thermo_DEMO_v1_5_application.bin) (do not downgrade).
