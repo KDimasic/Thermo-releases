@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.8",
+  "version": "1.9",
   "chip": "esp32c3",
-  "size": 1136432,
-  "sha256": "69e881b06dbf47501c20a6166755b7f46ddcda883b7255d01e9bdde3cda8e3e5",
-  "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v1.8/Thermo_DEMO_v1_8_application.bin"
+  "size": 1152768,
+  "sha256": "5e613b33734ae54845360adc1bae732842c9e344c542ebd815802b1253c53a43",
+  "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v1.9/Thermo_DEMO_v1_9_application.bin"
 }
