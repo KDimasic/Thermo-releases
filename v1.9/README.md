@@ -9,6 +9,12 @@
 - Weather source: [Open-Meteo](https://open-meteo.com/) (noncommercial prototype), optional consent-based approximate IP location via [IPWhois](https://ipwhois.io/).
 - v1.8: выбрать Beta, проверить обновления, ввести BETA и подтвердить. / v1.8: select Beta, check for updates, enter BETA and explicitly confirm.
 
+## Демонстрация диорам / Weather demo carousel
+
+![Шесть из шестнадцати синтетических сцен v1.9 beta: весна, лето, три стадии осени и зима / Six of sixteen v1.9 beta synthetic scenes](weather-examples.png)
+
+Программный рендер штатной графики v1.9, примеры её демонстрационного режима. Все значения условные; на экране есть явные метки DEMO. / Software rendering of actual v1.9 graphics, sampled from the 16-scene demo carousel. All values are synthetic and explicitly marked as DEMO.
+
 [Application BIN](Thermo_DEMO_v1_9_application.bin) · [Manifest](../manifest.json)
 
 No automatic installation, no gas control. Pipe temperatures and demo carousel values are simulated. Physical display timing and alarm/animation behavior require controlled testing; not a safety device. SHA-256 verifies integrity, not an independent developer signature.

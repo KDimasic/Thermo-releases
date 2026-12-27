@@ -87,6 +87,12 @@ In the existing local administrator web panel, select only the application BIN, 
 
 The manifest includes SHA-256 for integrity checking — **it is not an independent developer signature**. The device does not install updates automatically.
 
+### Weather diorama examples
+
+<p align="center"><a href="v1.9/README.md"><img src="v1.9/weather-examples.png" alt="Six examples of the v1.9 beta weather carousel" width="960"></a></p>
+
+*Software rendering from the corresponding firmware version using synthetic values (not a photograph of the LCD or a real forecast).* [v1.8 beta examples](v1.8/weather-examples.png) · [v1.9 beta examples](v1.9/weather-examples.png).
+
 ## Public materials
 
 This repository contains only application binaries, release descriptions, exported 3D models, CAD renderings, concept illustrations and instructions. CAD and firmware source code, personal information and contact details are not published.
