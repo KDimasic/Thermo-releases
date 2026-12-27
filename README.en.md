@@ -1,0 +1,89 @@
+# THERMO · Thermo DEMO
+
+[🇷🇺 Русский](README.md) | 🇬🇧 **English**
+
+**A local heating temperature monitor — from concept to engineering prototype.**
+
+<p align="center">
+  <strong>ESP32-C3 · Round display · Local Wi-Fi · V3 enclosure</strong>
+</p>
+
+<p align="center">
+  <img src="hardware/V3/boiler-concept.png" alt="Concept: THERMO next to a pellet boiler with two external temperature probes" width="100%">
+</p>
+
+*AI-generated concept visualization based on the actual DEMO v1.6 interface, not a photograph of a completed installation. Two probes on the supply and return pipes are a proposed future configuration.*
+
+[Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v15)
+
+## Why THERMO
+
+THERMO is conceived as a compact hydronic heating monitor: view pipe temperatures, observe a user-defined alarm threshold, identify unusual heating patterns, and access the readings on a local network. The current prototype uses a round GC9A01 display (240 × 240) and an ESP32-C3 controller.
+
+<p align="center">
+  <img src="hardware/V3/product-concept.png" alt="Concept of a white enclosure with a rotary ring, round DEMO display and two future probes" width="780">
+</p>
+
+*AI-generated product concept with two proposed contact probes. The pictured display is based on the DEMO graphics; photographic details may differ from the exact digital rendering.*
+
+### DEMO display
+
+<p align="center">
+  <img src="hardware/V3/lcd-preview.png" alt="Exact digital DEMO LCD rendering: NORMAL, 62.4°C, limit 80°C" width="400">
+</p>
+
+*Exact digital rendering of the v1.6 LCD/Web interface (240 × 240, enlarged with nearest-neighbor scaling). Synthetic demo parameters: 62.4°C, threshold 80°C and illustrative time 12:00. Network details are masked; no password is shown. These are not real sensor readings.*
+
+## What the DEMO can do
+
+| Feature | Implementation |
+| --- | --- |
+| Temperature and alarm | Simulated heating and cooling, an adjustable threshold, warning and alarm acknowledgment |
+| Round display | Scale with a green temperature marker and an amber threshold marker |
+| Local web panel | View data and adjust parameters on the local network |
+| Connectivity | Wi-Fi and a QR code for initial setup |
+| Updates | Upload the application BIN over Wi-Fi (OTA); no automatic installation |
+
+**Status:** engineering demo; all temperatures are simulated. Individual builds have been compiled and tested in software; each new version still requires physical verification on the board and on the intended network.
+
+## What could be added
+
+- **Two external DS18B20 probes** on the supply and return pipes to observe heating and the temperature difference. Accuracy, attachment and calibration must be verified before use; an external contact probe measures pipe surface temperature.
+- **Temperature and event history** for analyzing heating cycles and identifying unusual changes.
+- **Approved pellet boiler integration:** a future version could receive burner status and, when permitted by the manufacturer, issue requests to change the operating mode or pellet feed demand via the manufacturer's supported automation interface. This would require separate development, qualified verification and all independent boiler safeguards to remain in place. Direct control of the auger or burner, or bypassing safety systems, is not intended.
+
+> **Important:** this is an interface demonstration, not a safety device or a boiler controller. Do not connect it to gas automation, fuel feed mechanisms or mains circuits, and do not place its plastic enclosure next to hot surfaces. Concept illustrations are not wiring instructions.
+
+## V3 enclosure and assembly
+
+A printable 114 × 88 mm enclosure with a marked rotary ring and a hidden removable retainer. Models are available for trial printing.
+
+<p align="center">
+  <img src="hardware/V3/front-panel.jpg" alt="Actual CAD rendering of the V3 front panel and ring" width="390">
+  <img src="hardware/V3/rear-assembly.jpg" alt="Actual CAD rendering of the rear ring assembly and optical disk" width="390">
+</p>
+
+*Renderings of the exported STL meshes: front panel, ring and internal assembly. Electronics are not shown; physical fit has not been verified.*
+
+| Material | Link |
+| --- | --- |
+| Illustrated assembly guide, 6 pages (Russian) | [PDF](hardware/V3/Thermo_V3_Assembly_Guide.pdf) |
+| Main models, 14 STL files | [ZIP](hardware/V3/Thermo_Case_V3_PROTOTYPE.zip) |
+| Interchangeable retainers, 4 STL files | [ZIP](hardware/V3/Thermo_V3_Fit_Stops.zip) |
+| Printing and assembly notes (Russian) | [README](hardware/V3/README.md) |
+
+STL geometry has been checked programmatically. Physical clearances, encoder and button mechanics, and the durability of moving parts have not been tested. Start with a trial sector and dry fit; the serviceable removable-retainer version is preferred.
+
+## Firmware v1.5
+
+Fixed round-scale redraw and added a local favicon; the short current-temperature marker is green and the long threshold marker is amber.
+
+- [BIN v1.5](v1.5/Thermo_DEMO_v1_5_application.bin) · [manifest.json](manifest.json)
+
+In the existing local administrator web panel, select only the application BIN, confirm the OTA update, wait for restart and sign in with the current web credentials. Do not erase Flash or downgrade a newer version to an older one. An empty board requires a separate initial flashing package.
+
+The manifest includes SHA-256 for integrity checking — **it is not an independent developer signature**. The device does not install updates automatically.
+
+## Public materials
+
+This repository contains only application binaries, release descriptions, exported 3D models, CAD renderings, concept illustrations and instructions. CAD and firmware source code, personal information and contact details are not published.
