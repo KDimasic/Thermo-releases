@@ -16,7 +16,11 @@
 
 [Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v22-beta)
 
-## Manual nightly test build 2.3.4-night
+## Manual nightly test build 2.3.5-night — separate Night channel
+
+[Release notes, application BIN and exact relink](v2.3.5-night/README.md) · [Night manifest](night/manifest.json). After a one-time update to 2.3.5-night, select Night in web settings, check GitHub, type NIGHT and confirm installation of a newer version. No automatic installation. Earlier firmware does not know this endpoint and needs the first local application BIN update. GitHub installation is blocked during sensor fault/alarm. Beta 2.2 and Stable unchanged. Host/Chromium/target/OTA and exact relink passed; no physical OTA test.
+
+## Previous manual nightly test build 2.3.4-night
 
 [Release notes, application BIN and exact relink](v2.3.4-night/README.md). The status badge no longer overlaps the Pipe / Weather controls. Real Chromium layout test: 107 cases, zoom and larger text; prior overlap −6 px, new minimum gap 12 px. Wi-Fi scan and alarm logic remain unchanged. Night/manual only, hardware tests pending.
 
