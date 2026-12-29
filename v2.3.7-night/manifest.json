@@ -1,0 +1,10 @@
+{
+  "version": "2.3.7-night",
+  "chip": "esp32c3",
+  "size": 1285104,
+  "sha256": "d5753b339671dc4ab0479d4c970c80b89fcbee5dca43dacba1730797568c97c7",
+  "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v2.3.7-night/Thermo_2_3_7-night_application.bin",
+  "numeric_version": "2.3.7",
+  "channel": "manual-night",
+  "automatic_update": false
+}
