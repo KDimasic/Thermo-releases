@@ -16,7 +16,11 @@
 
 [Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v22-beta)
 
-## Manual nightly test build 2.3.2-night
+## Manual nightly test build 2.3.3-night
+
+[Release notes, application BIN and exact relink](v2.3.3-night/README.md). Added explicit local admin Wi-Fi 2.4 GHz discovery: show SSID, RSSI and security type; choose a name and confirm connection separately. Manual SSID entry remains available. Software/OTA checks, application SHA-256 and exact relink passed; radio and alarm hardware checks pending. Not stable or a safety system. Beta channel 2.2 remains unchanged.
+
+## Previous manual nightly test build 2.3.2-night
 
 [Release notes, application BIN, exact relink and licenses](v2.3.2-night/README.md). Two real DS18B20 probes, separate settings and LCD schedule, skipped unchanged weather frames. Real mode requires independent sensor assignment; DEMO is separate. Software and OTA checks passed; physical sensors, sounder and thermal behavior remain untested. Not stable or a safety system; manual only. Existing beta remains 2.2. The following DEMO materials describe historical versions.
 
