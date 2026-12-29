@@ -1,0 +1,142 @@
+[
+  {
+    "number": 1,
+    "path": "STL/01_thermo_rear_V3_5_29mm_18x12.stl",
+    "original": "BASE/thermo_rear_V3_5_29mm_18x12.stl",
+    "title": "Задняя ванна V3.5",
+    "status": "БАЗА",
+    "sha256": "abab73e552a5ce5d0dde72e4310d1c98181745570b9a7c18d4f7993daca895bc",
+    "git_blob": "801cdc8eb8638760d4002fa4abd7cb9fddf2e854",
+    "size": 266084
+  },
+  {
+    "number": 2,
+    "path": "STL/02_panel_service_V3_2_P44_H94.stl",
+    "original": "BASE/panel_service_V3_2_P44_H94.stl",
+    "title": "Лицевая панель H94",
+    "status": "БАЗА",
+    "sha256": "5637aacc002a6cc91acdecd8150b2fc6e8100202eeff1db8b869001f1e034a09",
+    "git_blob": "57ea92c379d142c718722b97f6acf8958215874e",
+    "size": 443581
+  },
+  {
+    "number": 3,
+    "path": "STL/03_ring_service.stl",
+    "original": "BASE/ring_service.stl",
+    "title": "Поворотное кольцо SERVICE",
+    "status": "БАЗА",
+    "sha256": "d9d29db20df6b84dd967240c8edef810eab337a18895e83d3f230d43c2a063af",
+    "git_blob": "53f19f728497d932429112ce49d06696aafe5d36",
+    "size": 1018611
+  },
+  {
+    "number": 4,
+    "path": "STL/04_retainer_V3_1_R44p5.stl",
+    "original": "BASE/retainer_V3_1_R44p5.stl",
+    "title": "Внутренний стопор кольца",
+    "status": "БАЗА",
+    "sha256": "222b42e5467e4cc7e64f256bb7e22e3939c90186dd3cb998830d3f1a0fc8f852",
+    "git_blob": "b9c03f408282c12ad4f0085a2f327c1fd9256a68",
+    "size": 202494
+  },
+  {
+    "number": 5,
+    "path": "STL/05_carrier_gc9a01_demo.stl",
+    "original": "BASE/carrier_gc9a01_demo.stl",
+    "title": "Носитель GC9A01",
+    "status": "БАЗА",
+    "sha256": "d6ae65f92d14a4ec0711ee5f3a63419ffb1a26c2efc7cdf54b34df1bff7bdf81",
+    "git_blob": "ae43b005bc8722deeeb70495bf11e91bf90e330c",
+    "size": 352709
+  },
+  {
+    "number": 6,
+    "path": "STL/06_trim_V3_5_detent_LAB.stl",
+    "original": "LAB_ENCODER/trim_V3_5_detent_LAB.stl",
+    "title": "Окантовка LCD с креплением лепестка",
+    "status": "LAB",
+    "sha256": "27c7f55895f9ad06aa2774f056c47c2817c1b6550ff427782306df86c6e212be",
+    "git_blob": "4d630d8f18c8851762b5cb622ea8a45be8172654",
+    "size": 214484
+  },
+  {
+    "number": 7,
+    "path": "STL/07_track_V3_5_LAB.stl",
+    "original": "LAB_ENCODER/track_V3_5_LAB.stl",
+    "title": "Оптическая дорожка: 24 прорези, 24 выемки",
+    "status": "LAB",
+    "sha256": "1509302460877d48bfb12542810d1ad027f185a401cc7f9e7f2bab6ad806941b",
+    "git_blob": "8159b9a3707a72a60ea5ac6b4f2d6b75d4f5c1e6",
+    "size": 218284
+  },
+  {
+    "number": 8,
+    "path": "STL/08_detent_V3_5_LAB.stl",
+    "original": "LAB_ENCODER/detent_V3_5_LAB.stl",
+    "title": "Упругий лепесток (трещотка)",
+    "status": "LAB",
+    "sha256": "f0d82266c043aafe3f99a338d5828565c51425a9ea5f359bdb177d871bcdef5d",
+    "git_blob": "8b785657d5f259830302be5d059c9cd76d6fdb16",
+    "size": 42184
+  },
+  {
+    "number": 9,
+    "path": "STL/09_trim_V3_2_H23p2.stl",
+    "original": "BASE/trim_V3_2_H23p2.stl",
+    "title": "Обычная окантовка (альтернатива 06–08)",
+    "status": "АЛЬТЕРНАТИВА",
+    "sha256": "713f5d6cfbbf02e7f0b5c5a644d9b57cc8bd56cd4184986cac281b42c88994a2",
+    "git_blob": "f4765227622e2bdc1b4f2b4f50c3e5062b93b000",
+    "size": 588016
+  },
+  {
+    "number": 10,
+    "path": "STL/10_marks.stl",
+    "original": "OPTIONAL/marks.stl",
+    "title": "48 декоративных рисок, один многоматериальный объект",
+    "status": "ОПЦИЯ",
+    "sha256": "31a5680b19c1bf1587a01ae720fe3a962976a0652f865d32e5ebe7e1126ebf12",
+    "git_blob": "ce3abaf061d29b0927e63d9b1ac40474db435293",
+    "size": 544219
+  },
+  {
+    "number": 11,
+    "path": "STL/11_button.stl",
+    "original": "OPTIONAL/button.stl",
+    "title": "Боковой толкатель кнопки",
+    "status": "ОПЦИЯ",
+    "sha256": "08396b8d8c837c3c1751f195e17f51c1a48594b34fac0e4dd153c9ff061a4fce",
+    "git_blob": "1d8bf7088e5145480162ef3848f5aa30dc235dbe",
+    "size": 107056
+  },
+  {
+    "number": 12,
+    "path": "STL/12_button_bracket.stl",
+    "original": "OPTIONAL/button_bracket.stl",
+    "title": "Кронштейн кнопки",
+    "status": "ОПЦИЯ",
+    "sha256": "7b6de0a7044a7fbc4b37937f4fca3c8e868aa04cfa50e11315d5ae7ad2617fc7",
+    "git_blob": "1c1bb786581d75d9f4def9dc02bc3dbcb2e083fe",
+    "size": 54357
+  },
+  {
+    "number": 13,
+    "path": "STL/13_fit_coupon_ESP_DC_V3_5_29mm.stl",
+    "original": "FIT_COUPONS/fit_coupon_ESP_DC_V3_5_29mm.stl",
+    "title": "Пробник посадки ESP и гнезда DC",
+    "status": "ПРОБА",
+    "sha256": "887c4fc84db6c0a950f56a09f0539d9e714d22a1374dc89ea47ca285cb7d89e0",
+    "git_blob": "8b05854f6d03f8a8e1b13bff1ad250f7270b4185",
+    "size": 43884
+  },
+  {
+    "number": 14,
+    "path": "STL/14_fit_coupon_DCDC_V3_5_18x12mm.stl",
+    "original": "FIT_COUPONS/fit_coupon_DCDC_V3_5_18x12mm.stl",
+    "title": "Пробник посадки DC/DC",
+    "status": "ПРОБА",
+    "sha256": "8144faa79f2727ff6bb2c5ed3306b199899fb71a4c5253672868117bcf647d98",
+    "git_blob": "c3612e6f38f478c850a779b641b30808399ed0ed",
+    "size": 15884
+  }
+]
