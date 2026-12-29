@@ -1,0 +1,10 @@
+{
+  "version": "2.3.6-night",
+  "numeric_version": "2.3.6",
+  "channel": "manual-night",
+  "automatic_update": false,
+  "chip": "esp32c3",
+  "size": 1284032,
+  "sha256": "cb7533c98476561af823d19a74d85d776fa1527d7378dc3f2ff0693df10f2abe",
+  "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v2.3.6-night/Thermo_2_3_6-night_application.bin"
+}
