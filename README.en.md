@@ -18,7 +18,11 @@
 
 [Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v22-beta)
 
-## Manual nightly test build 2.3.6-night — first WEB login
+## Manual nightly test build 2.3.7-night — daylight palette
+
+[Release notes, BIN and exact relink](v2.3.7-night/README.md) · [Night manifest](night/manifest.json). Warm green/brown daylight woodland for snowless winter and late autumn, subtle evergreen accents in snowy winter. Night scenes and snow mask unchanged. Explicit Night confirmation only; Beta/Stable unchanged. Software/OTA and exact relink passed, physical verification pending.
+
+## Previous manual nightly test build 2.3.6-night — first WEB login
 
 [Release notes, application BIN and exact relink](v2.3.6-night/README.md) · [Night manifest](night/manifest.json). Fresh uncommissioned units only: temporary WEB login thermo / ThermoSetup with mandatory unique new password. Wi-Fi retains an individual WPA2 key physically shown on LCD/QR. Existing accounts and AP keys are not reset. Update from 2.3.5-night by selecting Night and confirming NIGHT; GitHub installation is blocked for active alarm/sensor fault. Software/Chromium/target/OTA/exact relink checks passed; physical test pending.
 
