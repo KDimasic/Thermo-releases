@@ -21,6 +21,14 @@
 [Release notes, application BIN, exact relink and licenses](v2.3.2-night/README.md). Two real DS18B20 probes, separate settings and LCD schedule, skipped unchanged weather frames. Real mode requires independent sensor assignment; DEMO is separate. Software and OTA checks passed; physical sensors, sounder and thermal behavior remain untested. Not stable or a safety system; manual only. Existing beta remains 2.2. The following DEMO materials describe historical versions.
 
 
+## V3.4 enclosure — updated mechanical nightly prototype
+
+[STL models](hardware/V3.4/THERMO_V3_4_STL.zip) · [Illustrated guide, 20 pages (RU)](hardware/V3.4/THERMO_V3_4_Assembly_RU.pdf) · [Fit coupon](hardware/V3.4/fit_coupon_ESP_DC.stl) · [Notes](hardware/V3.4/README.md).
+
+![V3.4 digital exploded view](hardware/V3.4/exploded.jpg)
+
+Rear enclosure with ESP32-C3 Super Mini cradle, USB-C access, 12 V DC 5.5×2.5 mm inlet and cable routing; includes matching V3.2 H94 front parts and optional V3.3 detachable wall mount. Do not mix with the old H88 rear. Nominal CAD checks only; physical and electrical qualification pending. Print the coupon first. The current power plan uses a verified 12-to-3.3 V converter; the 12-to-5 V block in the PDF is an earlier illustrative placeholder, not a wiring instruction.
+
 ## Why THERMO
 
 THERMO is conceived as a compact hydronic heating monitor: view pipe temperatures, observe a user-defined alarm threshold, identify unusual heating patterns, and access the readings on a local network. The current prototype uses a round GC9A01 display (240 × 240) and an ESP32-C3 controller.
@@ -59,7 +67,7 @@ THERMO is conceived as a compact hydronic heating monitor: view pipe temperature
 
 > **Important:** this is an interface demonstration, not a safety device or a boiler controller. Do not connect it to gas automation, fuel feed mechanisms or mains circuits, and do not place its plastic enclosure next to hot surfaces. Concept illustrations are not wiring instructions.
 
-## V3 enclosure and assembly
+## V3 enclosure and assembly (historical)
 
 A printable 114 × 88 mm enclosure with a marked rotary ring and a hidden removable retainer. Models are available for trial printing.
 
