@@ -1,6 +1,6 @@
 # THERMO · Thermo DEMO
 
-**[V4 — numbered current print kit (RU)](hardware/V4/README.md)** — single ZIP, 14 exact V3.5/LAB models, 8-part experimental mechanical variant; no geometry or firmware change.
+**[V4.1 — numbered current print kit (RU)](hardware/V4/README.md)** — item 06 aperture Ø33.5, 13 other STL unchanged; no firmware change.
 
 **[Current complete print table: V3.5 + experimental track/detent LAB (RU)](hardware/parts-gallery/PRINT_CURRENT_RU.md)** — one ZIP; mechanical only, no functioning encoder claim.
 
