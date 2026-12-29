@@ -135,3 +135,9 @@ This repository contains only application binaries, release descriptions, export
 
 
 [Four seasonal backgrounds and independent animated rain, snow and fog layers](visual-previews/README.md) — separate visual previews of the corrected renderer (not a separate firmware release).
+
+
+## Enclosure V3.5-night — fit correction
+
+[Complete STL/SCAD ZIP](hardware/V3.5/THERMO_V3_5_STL_SCAD.zip) · [Instructions](hardware/V3.5/README_EN.md) · [Fit diagram](hardware/V3.5/fit_layout.svg). ESP longitudinal fit 29 mm (19.9 mm side guide unchanged); 18×12 mm DC/DC pocket for a 17×11×4 mm module. Print both coupons first. Physical V3.5 fit and electrical safety unverified. Current logic supply is verified 12→3.3 V, separate 12 V buzzer branch.
+

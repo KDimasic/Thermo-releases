@@ -1,0 +1,8 @@
+THERMO V3.5-night — digital checks only.
+Baseline V3.4 archive SHA256 d894f36bcbcb2c5ce5adf80aa433d8f44b879174502965ee97f60dcbd0831c65.
+ESP longitudinal 29.0 mm; measured board length 28.0 mm and assumed transverse 18 mm. Inside USB wall Y44.8; stop inner faces Y15.8, unchanged side clear X19.9. Two tabs leave 7.2 mm between their inner X edges. Actual clone antenna and components must be checked.
+Regulator 18×12 actual mesh, measured envelope 17×11×4. Support Z3.7, board top Z7.7, carrier plane Z13 (5.3 mm clearance). Rear external 114×94×34 unchanged.
+CSG (OpenSCAD): pcb/whole ESP 28 mm envelope vs rear: planar contact Z5.7, volume 0. Same as V3.4 baseline. stop_board, stop_carrier, stop_panel, stop_ring, stop_retainer, stop_trim, board_carrier, tether: empty. Regulator measured envelope vs rear: planar contact Z3.7, volume 0. regulator_carrier, regulator_new_cradle_carrier, regulator_wires and regulator_wires_carrier (nominal two cable corridors only): empty. old_removed_outside_reg, new_added_outside_cradles: empty. Thus no other removal/addition beyond cradles. All final STL have closed edges and zero zero-area faces.
+ESP coupon rebuild from final SCAD: same 876 triangles count, 426 vertices exactly equal after quantization (1e-5 mm), same bounding box and volume; triangulation order/hash differs. Delivered original audited coupon preserved. 
+Legacy wall adapter and wall plate each contain one zero-area triangle; unchanged and not recommended to print before separate check. Other reused required STL retain previous audit.
+Physical test: V3.4 fit coupon USB, DC and ESP base fit reported, V3.5 fit not yet performed. No thermal/load/RF/electrical validation.

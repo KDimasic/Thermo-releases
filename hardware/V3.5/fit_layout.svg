@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="730" viewBox="0 0 960 730">
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5 0 7z" fill="#34485a"/></marker></defs>
+<rect width="960" height="730" fill="#f8fafb"/><style>text{font-family:DejaVu Sans, sans-serif;fill:#243744;font-size:16px}.head{font-size:25px;font-weight:bold}.small{font-size:14px}.bold{font-weight:bold}.dim{stroke:#34485a;stroke-width:1.5;marker-start:url(#arr);marker-end:url(#arr)}</style>
+<text x="32" y="37" class="head">THERMO V3.5-night · посадочные места</text>
+<text x="32" y="63">Вид внутрь; USB сверху (+Y). Схема координат, не фото сборки.</text>
+<!-- X=-57..57 Y=-47..47; 5px/mm; center 360,330 -->
+<rect x="75" y="95" width="570" height="470" rx="22" fill="#e1e7eb" stroke="#718391" stroke-width="3"/><rect x="86" y="106" width="548" height="448" rx="15" fill="#fff" stroke="#9caab3"/>
+<rect x="417.5" y="94" width="70" height="12" fill="#fff" stroke="#718391"/>
+<text x="420" y="87" class="small">USB-C</text>
+<!-- ESP body X9.5..27.5 Y16.3..44.3 -->
+<rect x="407.5" y="108.5" width="90" height="140" rx="3" fill="#b1dccd" stroke="#34866f"/>
+<rect x="392.5" y="135" width="9.5" height="70" fill="#72828f"/><rect x="501.5" y="135" width="9.5" height="70" fill="#72828f"/>
+<!-- stops y13.8..15.8 X12.5 and22.1 -->
+<rect x="422.5" y="251" width="12" height="10" fill="#ec873c"/><rect x="470.5" y="251" width="12" height="10" fill="#ec873c"/>
+<line x1="538" y1="106" x2="538" y2="251" class="dim"/><text x="548" y="182" class="bold">29,0</text>
+<text x="415" y="167" class="bold">ESP</text><text x="413" y="190" class="small">28 мм</text><text x="396" y="279" class="small">два упора</text>
+<!-- regulator 18x12 clear X-31..-13 Y11..23 -->
+<rect x="205" y="215" width="90" height="60" fill="#b1dccd" stroke="#34866f" stroke-dasharray="5 3"/>
+<rect x="207.5" y="217.5" width="85" height="55" fill="#7fbfa9" fill-opacity=".5" stroke="#34866f"/>
+<rect x="195" y="215" width="10" height="60" fill="#72828f"/><rect x="295" y="215" width="10" height="60" fill="#72828f"/>
+<g fill="#ec873c"><rect x="207.5" y="205" width="12.5" height="10"/><rect x="280" y="205" width="12.5" height="10"/><rect x="207.5" y="275" width="12.5" height="10"/><rect x="280" y="275" width="12.5" height="10"/></g>
+<line x1="205" y1="195" x2="295" y2="195" class="dim"/><text x="234" y="187" class="bold">18,0</text><line x1="182" y1="215" x2="182" y2="275" class="dim"/><text x="135" y="250" class="bold">12,0</text>
+<text x="216" y="240" class="bold">DC/DC</text><text x="215" y="260" class="small">17×11×4</text>
+<text x="170" y="309" class="small">открытые торцы для проводов</text>
+<rect x="440" y="390" width="90" height="75" stroke="#86929d" stroke-dasharray="6 4" fill="#f7f7f7"/>
+<text x="449" y="430" class="small">MOSFET</text>
+<path d="M75 410h11" stroke="#3d4c57" stroke-width="16"/><text x="93" y="416" class="small">DC Ø8,3</text>
+<rect x="675" y="96" width="253" height="470" rx="12" fill="#fff" stroke="#b5c3cb"/>
+<text x="695" y="130" class="bold">ESP</text><text x="695" y="158">• длина 28 мм</text><text x="695" y="184">• просвет 29 мм</text><text x="695" y="210">• ширина 19,9 мм</text><text x="695" y="236" class="small">Антенна: не зажимать</text>
+<line x1="695" y1="253" x2="910" y2="253" stroke="#dce4e9"/>
+<text x="695" y="283" class="bold">DC/DC</text><text x="695" y="313">• плата 17×11×4</text><text x="695" y="339">• место 18×12</text><text x="695" y="365">• 0,5 мм на сторону</text><text x="695" y="391" class="small">5,3 мм до carrier (CAD)</text>
+<line x1="695" y1="408" x2="910" y2="408" stroke="#dce4e9"/><text x="695" y="437" class="bold">Легенда</text><rect x="695" y="451" width="17" height="17" fill="#ec873c"/><text x="720" y="465">новые упоры</text><rect x="695" y="478" width="17" height="17" fill="#72828f"/><text x="720" y="492">направляющие</text><rect x="695" y="505" width="17" height="17" fill="#b1dccd"/><text x="720" y="519">габариты плат</text>
+<rect x="75" y="596" width="853" height="101" rx="9" fill="#fff2e2" stroke="#dca15e"/><text x="94" y="626" class="bold">Сначала два пробника. Проверять посадку без питания.</text><text x="94" y="655">Внешние 12 В → 3,3 В логика; отдельная 12 В ветвь зуммера.</text><text x="94" y="681">Схема 12→5 В в PDF V3.4 устарела. Физические испытания V3.5 ещё впереди.</text>
+</svg>
