@@ -1,5 +1,7 @@
 # THERMO V3.4 mechanical nightly / корпус V3.4
 
+[Каталог всех STL с изображениями и назначением](PARTS_RU.md) — реальные 3D-модели в двух ракурсах.
+
 **Digital mechanical prototype only. / Только цифровой механический прототип.**
 
 - [STL package](THERMO_V3_4_STL.zip): new rear and fit coupon in STL/, compatible H94 front, retainer, ring and optional wall mount in source/. No obsolete rear part included.

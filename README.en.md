@@ -1,5 +1,7 @@
 # THERMO · Thermo DEMO
 
+[Illustrated catalog of every STL (RU)](hardware/parts-gallery/README.md) · rendered from the actual meshes.
+
 [🇷🇺 Русский](README.md) | 🇬🇧 **English**
 
 **A local heating temperature monitor — from concept to engineering prototype.**

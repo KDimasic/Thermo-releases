@@ -1,0 +1,25 @@
+# ТЕРМО V3.4 — каталог CAD-деталей
+
+**Предыдущая механика H94.** 13 STL. Для новых посадок ESP 29 мм и DC/DC 18×12 мм выбирайте [V3.5](../V3.5/PARTS_RU.md). Не смешивать H88. См. [инструкцию](README.md).
+
+**Изображения построены непосредственно из опубликованных STL, не фотографии печати и не ИИ-концепты.** Два ракурса каждого файла. Размеры взяты из координат STL; изображения масштабируются независимо. Названия и архивы указаны буквально; совпадающие побайтно STL используют один рендер. Для скачивания откройте ZIP, найдите указанный путь. Номинальная CAD-геометрия не гарантирует физическую посадку.
+
+| Два вида детали | Назначение и статус | Файл внутри архива |
+|---|---|---|
+| [![fit_coupon_ESP_DC.stl](../parts-gallery/images/v3_4_fit_coupon_esp_dc_445b2f7f.jpg)](../parts-gallery/images/v3_4_fit_coupon_esp_dc_445b2f7f.jpg) | **Старый пробник ESP и гнезда DC**<br>Только V3.4. ESP/USB и шайба DC; места преобразователя нет. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`STL/fit_coupon_ESP_DC.stl` |
+| [![thermo_rear_V3_4_Wired.stl](../parts-gallery/images/v3_5_thermo_rear_v3_4_wired_3e7c0e89.jpg)](../parts-gallery/images/v3_5_thermo_rear_v3_4_wired_3e7c0e89.jpg) | **Задняя ванна V3.4**<br>Основная деталь только этой предыдущей ревизии. Для V3.5 не использовать. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`STL/thermo_rear_V3_4_Wired.stl` |
+| [![panel_service_V3_2_P44_H94.stl](../parts-gallery/images/v3_5_panel_service_v3_2_p44_h94_5637aacc.jpg)](../parts-gallery/images/v3_5_panel_service_v3_2_p44_h94_5637aacc.jpg) | **Лицевая панель H94**<br>Основная, совместима с V3.4/V3.5. Не смешивать с H88. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/panel_service_V3_2_P44_H94.stl` |
+| [![ring_service.stl](../parts-gallery/images/v3_5_ring_service_d9d29db2.jpg)](../parts-gallery/images/v3_5_ring_service_d9d29db2.jpg) | **Поворотное кольцо SERVICE**<br>Основная. Съёмное, 48 декоративных рисок при желании. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/ring_service.stl` |
+| [![retainer_V3_1_R44p5.stl](../parts-gallery/images/v3_5_retainer_v3_1_r44p5_222b42e5.jpg)](../parts-gallery/images/v3_5_retainer_v3_1_r44p5_222b42e5.jpg) | **Внутренний стопор кольца**<br>Основная. Удерживает съёмный фланец; три винтовые точки. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/retainer_V3_1_R44p5.stl` |
+| [![carrier_gc9a01_demo.stl](../parts-gallery/images/v3_5_carrier_gc9a01_demo_d6ae65f9.jpg)](../parts-gallery/images/v3_5_carrier_gc9a01_demo_d6ae65f9.jpg) | **Носитель GC9A01**<br>Основная. Два паза под отверстия платы, опоры LCD. Без оптического трека и детента. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/carrier_gc9a01_demo.stl` |
+| [![trim_V3_2_H23p2.stl](../parts-gallery/images/v3_5_trim_v3_2_h23p2_713f5d6c.jpg)](../parts-gallery/images/v3_5_trim_v3_2_h23p2_713f5d6c.jpg) | **Неподвижная окантовка LCD**<br>Основная. Не вращается с кольцом, вырез под хвост дисплея. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/trim_V3_2_H23p2.stl` |
+| [![marks.stl](../parts-gallery/images/v3_5_marks_31a5680b.jpg)](../parts-gallery/images/v3_5_marks_31a5680b.jpg) | **48 декоративных рисок**<br>Опционально. Загружать с ring_service как части объекта без смещения; не импульсы энкодера. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/marks.stl` |
+| [![button.stl](../parts-gallery/images/v3_5_button_08396b8d.jpg)](../parts-gallery/images/v3_5_button_08396b8d.jpg) | **Боковой толкатель кнопки**<br>Опционально. Сам по себе не электрическая кнопка. Проверить ход. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/button.stl` |
+| [![button_bracket.stl](../parts-gallery/images/v3_5_button_bracket_7b6de0a7.jpg)](../parts-gallery/images/v3_5_button_bracket_7b6de0a7.jpg) | **Кронштейн кнопки**<br>Опционально. Подгонять под фактический выключатель. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/button_bracket.stl` |
+| [![thermo_adapter.stl](../parts-gallery/images/v3_5_thermo_adapter_e75f6dfb.jpg)](../parts-gallery/images/v3_5_thermo_adapter_e75f6dfb.jpg) | **Ответная площадка стенового крепления**<br>Опционально. Не печатать до отдельной проверки/испытаний: одна нулевая грань. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/thermo_adapter.stl` |
+| [![thermo_wall_plate.stl](../parts-gallery/images/v3_5_thermo_wall_plate_69cbaf0a.jpg)](../parts-gallery/images/v3_5_thermo_wall_plate_69cbaf0a.jpg) | **Стеновая пластина с крюками**<br>Опционально. Не печатать до отдельной проверки/испытаний: одна нулевая грань. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/thermo_wall_plate.stl` |
+| [![thermo_spacer.stl](../parts-gallery/images/v3_5_thermo_spacer_aeeeae4a.jpg)](../parts-gallery/images/v3_5_thermo_spacer_aeeeae4a.jpg) | **Проставка стеновой площадки**<br>Опционально. Вместе с настенным узлом; не использовать до проверки всего крепления. | [THERMO_V3_4_STL.zip](THERMO_V3_4_STL.zip)<br>`source/thermo_spacer.stl` |
+
+[К списку всех ревизий](../parts-gallery/README.md)
+
+Старые архивы и исходная геометрия не изменены. Печать и проверка при отключённом питании.

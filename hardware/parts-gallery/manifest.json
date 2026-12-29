@@ -1,0 +1,600 @@
+[
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "STL/fit_coupon_DCDC_V3_5_18x12mm.stl",
+    "sha256": "8144faa79f2727ff6bb2c5ed3306b199899fb71a4c5253672868117bcf647d98",
+    "render": "v3_5_fit_coupon_dcdc_v3_5_18x12mm_8144faa7.jpg",
+    "dims": [
+      29.0,
+      18.5,
+      5.199999809265137
+    ],
+    "triangles": 316
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "STL/fit_coupon_ESP_DC_V3_5_29mm.stl",
+    "sha256": "887c4fc84db6c0a950f56a09f0539d9e714d22a1374dc89ea47ca285cb7d89e0",
+    "render": "v3_5_fit_coupon_esp_dc_v3_5_29mm_887c4fc8.jpg",
+    "dims": [
+      58.5,
+      35.29999923706055,
+      15.0
+    ],
+    "triangles": 876
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "STL/thermo_rear_V3_5_29mm_18x12.stl",
+    "sha256": "abab73e552a5ce5d0dde72e4310d1c98181745570b9a7c18d4f7993daca895bc",
+    "render": "v3_5_thermo_rear_v3_5_29mm_18x12_abab73e5.jpg",
+    "dims": [
+      114.0,
+      94.0,
+      34.0
+    ],
+    "triangles": 5320
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/button.stl",
+    "sha256": "08396b8d8c837c3c1751f195e17f51c1a48594b34fac0e4dd153c9ff061a4fce",
+    "render": "v3_5_button_08396b8d.jpg",
+    "dims": [
+      24.0,
+      24.0,
+      10.579999923706055
+    ],
+    "triangles": 636
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/button_bracket.stl",
+    "sha256": "7b6de0a7044a7fbc4b37937f4fca3c8e868aa04cfa50e11315d5ae7ad2617fc7",
+    "render": "v3_5_button_bracket_7b6de0a7.jpg",
+    "dims": [
+      36.0,
+      12.0,
+      4.5
+    ],
+    "triangles": 360
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/carrier_gc9a01_demo.stl",
+    "sha256": "d6ae65f92d14a4ec0711ee5f3a63419ffb1a26c2efc7cdf54b34df1bff7bdf81",
+    "render": "v3_5_carrier_gc9a01_demo_d6ae65f9.jpg",
+    "dims": [
+      100.0,
+      80.0,
+      9.0
+    ],
+    "triangles": 2248
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/marks.stl",
+    "sha256": "31a5680b19c1bf1587a01ae720fe3a962976a0652f865d32e5ebe7e1126ebf12",
+    "render": "v3_5_marks_31a5680b.jpg",
+    "dims": [
+      72.0,
+      72.0,
+      0.6399999856948853
+    ],
+    "triangles": 3264
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/panel_service_V3_2_P44_H94.stl",
+    "sha256": "5637aacc002a6cc91acdecd8150b2fc6e8100202eeff1db8b869001f1e034a09",
+    "render": "v3_5_panel_service_v3_2_p44_h94_5637aacc.jpg",
+    "dims": [
+      114.0,
+      94.0,
+      7.800000190734863
+    ],
+    "triangles": 2722
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/retainer_V3_1_R44p5.stl",
+    "sha256": "222b42e5467e4cc7e64f256bb7e22e3939c90186dd3cb998830d3f1a0fc8f852",
+    "render": "v3_5_retainer_v3_1_r44p5_222b42e5.jpg",
+    "dims": [
+      91.0,
+      87.19999694824219,
+      2.200000047683716
+    ],
+    "triangles": 1236
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/ring_service.stl",
+    "sha256": "d9d29db20df6b84dd967240c8edef810eab337a18895e83d3f230d43c2a063af",
+    "render": "v3_5_ring_service_d9d29db2.jpg",
+    "dims": [
+      81.80000305175781,
+      81.80000305175781,
+      11.800000190734863
+    ],
+    "triangles": 6000
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/thermo_adapter.stl",
+    "sha256": "e75f6dfb4d43f9fe361952cfce65f42019bf1d86f3dfc867967ecee0ba6397fd",
+    "render": "v3_5_thermo_adapter_e75f6dfb.jpg",
+    "dims": [
+      89.0,
+      39.0,
+      9.0
+    ],
+    "triangles": 1272
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/thermo_spacer.stl",
+    "sha256": "aeeeae4a2163a342b18569019ddc3ced81f7a9441a09c531e37a873dd7e1575c",
+    "render": "v3_5_thermo_spacer_aeeeae4a.jpg",
+    "dims": [
+      93.19999694824219,
+      42.5,
+      2.0
+    ],
+    "triangles": 776
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/thermo_wall_plate.stl",
+    "sha256": "69cbaf0aae75538767dd2bb0ce7b5fb35b185325157fa03426dd79a17fbb6a5b",
+    "render": "v3_5_thermo_wall_plate_69cbaf0a.jpg",
+    "dims": [
+      102.69999694824219,
+      42.5,
+      10.199999809265137
+    ],
+    "triangles": 1404
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "source/trim_V3_2_H23p2.stl",
+    "sha256": "713f5d6cfbbf02e7f0b5c5a644d9b57cc8bd56cd4184986cac281b42c88994a2",
+    "render": "v3_5_trim_v3_2_h23p2_713f5d6c.jpg",
+    "dims": [
+      49.400001525878906,
+      42.599998474121094,
+      23.200000762939453
+    ],
+    "triangles": 3504
+  },
+  {
+    "version": "V3.5",
+    "archive": "THERMO_V3_5_STL_SCAD.zip",
+    "path": "CAD_reference_do_not_print/thermo_rear_V3_4_Wired.stl",
+    "sha256": "3e7c0e890a618fff74601bbbfff33daed47c23320ee59ca538ec3d9a06f20176",
+    "render": "v3_5_thermo_rear_v3_4_wired_3e7c0e89.jpg",
+    "dims": [
+      114.0,
+      94.0,
+      34.0
+    ],
+    "triangles": 5160
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "STL/thermo_rear_V3_4_Wired.stl",
+    "sha256": "3e7c0e890a618fff74601bbbfff33daed47c23320ee59ca538ec3d9a06f20176",
+    "render": "v3_5_thermo_rear_v3_4_wired_3e7c0e89.jpg",
+    "dims": [
+      114.0,
+      94.0,
+      34.0
+    ],
+    "triangles": 5160
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "STL/fit_coupon_ESP_DC.stl",
+    "sha256": "445b2f7f596e28ed3f384b01d1605b9fc7225a681af8af705cbea9189b345b1b",
+    "render": "v3_4_fit_coupon_esp_dc_445b2f7f.jpg",
+    "dims": [
+      58.5,
+      31.799999237060547,
+      15.0
+    ],
+    "triangles": 840
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/button_bracket.stl",
+    "sha256": "7b6de0a7044a7fbc4b37937f4fca3c8e868aa04cfa50e11315d5ae7ad2617fc7",
+    "render": "v3_5_button_bracket_7b6de0a7.jpg",
+    "dims": [
+      36.0,
+      12.0,
+      4.5
+    ],
+    "triangles": 360
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/thermo_spacer.stl",
+    "sha256": "aeeeae4a2163a342b18569019ddc3ced81f7a9441a09c531e37a873dd7e1575c",
+    "render": "v3_5_thermo_spacer_aeeeae4a.jpg",
+    "dims": [
+      93.19999694824219,
+      42.5,
+      2.0
+    ],
+    "triangles": 776
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/trim_V3_2_H23p2.stl",
+    "sha256": "713f5d6cfbbf02e7f0b5c5a644d9b57cc8bd56cd4184986cac281b42c88994a2",
+    "render": "v3_5_trim_v3_2_h23p2_713f5d6c.jpg",
+    "dims": [
+      49.400001525878906,
+      42.599998474121094,
+      23.200000762939453
+    ],
+    "triangles": 3504
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/marks.stl",
+    "sha256": "31a5680b19c1bf1587a01ae720fe3a962976a0652f865d32e5ebe7e1126ebf12",
+    "render": "v3_5_marks_31a5680b.jpg",
+    "dims": [
+      72.0,
+      72.0,
+      0.6399999856948853
+    ],
+    "triangles": 3264
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/panel_service_V3_2_P44_H94.stl",
+    "sha256": "5637aacc002a6cc91acdecd8150b2fc6e8100202eeff1db8b869001f1e034a09",
+    "render": "v3_5_panel_service_v3_2_p44_h94_5637aacc.jpg",
+    "dims": [
+      114.0,
+      94.0,
+      7.800000190734863
+    ],
+    "triangles": 2722
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/retainer_V3_1_R44p5.stl",
+    "sha256": "222b42e5467e4cc7e64f256bb7e22e3939c90186dd3cb998830d3f1a0fc8f852",
+    "render": "v3_5_retainer_v3_1_r44p5_222b42e5.jpg",
+    "dims": [
+      91.0,
+      87.19999694824219,
+      2.200000047683716
+    ],
+    "triangles": 1236
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/button.stl",
+    "sha256": "08396b8d8c837c3c1751f195e17f51c1a48594b34fac0e4dd153c9ff061a4fce",
+    "render": "v3_5_button_08396b8d.jpg",
+    "dims": [
+      24.0,
+      24.0,
+      10.579999923706055
+    ],
+    "triangles": 636
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/thermo_adapter.stl",
+    "sha256": "e75f6dfb4d43f9fe361952cfce65f42019bf1d86f3dfc867967ecee0ba6397fd",
+    "render": "v3_5_thermo_adapter_e75f6dfb.jpg",
+    "dims": [
+      89.0,
+      39.0,
+      9.0
+    ],
+    "triangles": 1272
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/thermo_wall_plate.stl",
+    "sha256": "69cbaf0aae75538767dd2bb0ce7b5fb35b185325157fa03426dd79a17fbb6a5b",
+    "render": "v3_5_thermo_wall_plate_69cbaf0a.jpg",
+    "dims": [
+      102.69999694824219,
+      42.5,
+      10.199999809265137
+    ],
+    "triangles": 1404
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/ring_service.stl",
+    "sha256": "d9d29db20df6b84dd967240c8edef810eab337a18895e83d3f230d43c2a063af",
+    "render": "v3_5_ring_service_d9d29db2.jpg",
+    "dims": [
+      81.80000305175781,
+      81.80000305175781,
+      11.800000190734863
+    ],
+    "triangles": 6000
+  },
+  {
+    "version": "V3.4",
+    "archive": "THERMO_V3_4_STL.zip",
+    "path": "source/carrier_gc9a01_demo.stl",
+    "sha256": "d6ae65f92d14a4ec0711ee5f3a63419ffb1a26c2efc7cdf54b34df1bff7bdf81",
+    "render": "v3_5_carrier_gc9a01_demo_d6ae65f9.jpg",
+    "dims": [
+      100.0,
+      80.0,
+      9.0
+    ],
+    "triangles": 2248
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/base.stl",
+    "sha256": "a01ab5f787943ce784f34532aca71291c13c1e091ddabae0378c50e2608b0828",
+    "render": "v3_base_a01ab5f7.jpg",
+    "dims": [
+      114.0,
+      88.0,
+      34.0
+    ],
+    "triangles": 3160
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/button.stl",
+    "sha256": "08396b8d8c837c3c1751f195e17f51c1a48594b34fac0e4dd153c9ff061a4fce",
+    "render": "v3_5_button_08396b8d.jpg",
+    "dims": [
+      24.0,
+      24.0,
+      10.579999923706055
+    ],
+    "triangles": 636
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/button_bracket.stl",
+    "sha256": "7b6de0a7044a7fbc4b37937f4fca3c8e868aa04cfa50e11315d5ae7ad2617fc7",
+    "render": "v3_5_button_bracket_7b6de0a7.jpg",
+    "dims": [
+      36.0,
+      12.0,
+      4.5
+    ],
+    "triangles": 360
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/carrier.stl",
+    "sha256": "6b2ea3d7a6c74c2b5c843318702df221493af4243c8ac4f88a5bd5560798b2d2",
+    "render": "v3_carrier_6b2ea3d7.jpg",
+    "dims": [
+      100.0,
+      80.0,
+      23.399999618530273
+    ],
+    "triangles": 3180
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/coupon_panel.stl",
+    "sha256": "c408118275cc184ce0e01fb20c6ccc4974193a58f0437d51966c7d1a4c8ca192",
+    "render": "v3_coupon_panel_c4081182.jpg",
+    "dims": [
+      6.089298248291016,
+      24.0,
+      12.800000190734863
+    ],
+    "triangles": 242
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/coupon_ring.stl",
+    "sha256": "fba889574dd391523bdcda475e534a34f6acdd3cc3b5a718759d7d7853d0b18c",
+    "render": "v3_coupon_ring_fba88957.jpg",
+    "dims": [
+      10.900001525878906,
+      24.0,
+      10.199999809265137
+    ],
+    "triangles": 424
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/detent.stl",
+    "sha256": "d86b4b4b4fb2f369777dd0dace739e83c37fc87c50b7d65ff098992709969465",
+    "render": "v3_detent_d86b4b4b.jpg",
+    "dims": [
+      19.349990844726562,
+      15.149999618530273,
+      2.200000047683716
+    ],
+    "triangles": 352
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/marks.stl",
+    "sha256": "31a5680b19c1bf1587a01ae720fe3a962976a0652f865d32e5ebe7e1126ebf12",
+    "render": "v3_5_marks_31a5680b.jpg",
+    "dims": [
+      72.0,
+      72.0,
+      0.6399999856948853
+    ],
+    "triangles": 3264
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/panel_capture.stl",
+    "sha256": "1e0e4dfec2a2390110710c32ad803e42a8edf2d9291a338d18b614614a3adce4",
+    "render": "v3_panel_capture_1e0e4dfe.jpg",
+    "dims": [
+      114.0,
+      88.0,
+      12.800000190734863
+    ],
+    "triangles": 3172
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/panel_service.stl",
+    "sha256": "1f93d1d9273d50549fd9db94a0c884936e959ee04ec2c47636aa222e017cc0cb",
+    "render": "v3_panel_service_1f93d1d9.jpg",
+    "dims": [
+      114.0,
+      88.0,
+      10.600000381469727
+    ],
+    "triangles": 2530
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/retainer.stl",
+    "sha256": "e035817e0b661c1e92b3ee828d01a2c38919d6ee0cdd8720b721a205e5b5b669",
+    "render": "v3_retainer_e035817e.jpg",
+    "dims": [
+      88.80000305175781,
+      87.19999694824219,
+      2.200000047683716
+    ],
+    "triangles": 1212
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/ring.stl",
+    "sha256": "e82e1fc78cb8fd1910e704f65951f5b0240d40733537bea648d9fd252e964646",
+    "render": "v3_ring_e82e1fc7.jpg",
+    "dims": [
+      81.80000305175781,
+      81.80000305175781,
+      10.199999809265137
+    ],
+    "triangles": 6000
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/ring_service.stl",
+    "sha256": "d9d29db20df6b84dd967240c8edef810eab337a18895e83d3f230d43c2a063af",
+    "render": "v3_5_ring_service_d9d29db2.jpg",
+    "dims": [
+      81.80000305175781,
+      81.80000305175781,
+      11.800000190734863
+    ],
+    "triangles": 6000
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_Case_V3_PROTOTYPE.zip",
+    "path": "STL/track.stl",
+    "sha256": "f5aef34669210a042fbb3f38bca762580e994d598aa9ad1bcf5da985507e2338",
+    "render": "v3_track_f5aef346.jpg",
+    "dims": [
+      69.4000015258789,
+      69.4000015258789,
+      7.400000095367432
+    ],
+    "triangles": 3436
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_V3_Fit_Stops.zip",
+    "path": "STL/retainer_step_0.2mm.stl",
+    "sha256": "0310011474e6716424ecda9298f4a8b080e060f9ac6acf64c6b62ff13b45f103",
+    "render": "v3_retainer_step_0.2mm_03100114.jpg",
+    "dims": [
+      88.80000305175781,
+      87.19999694824219,
+      2.4000000953674316
+    ],
+    "triangles": 1746
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_V3_Fit_Stops.zip",
+    "path": "STL/retainer_step_0.4mm.stl",
+    "sha256": "0928278607c48f6ebead9f74cebb03e14b096c6d4970a0ffefb308761d7a7e86",
+    "render": "v3_retainer_step_0.4mm_09282786.jpg",
+    "dims": [
+      88.80000305175781,
+      87.19999694824219,
+      2.5999999046325684
+    ],
+    "triangles": 1746
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_V3_Fit_Stops.zip",
+    "path": "STL/retainer_step_0.6mm.stl",
+    "sha256": "6c0024dfb1a1e69b814f03ce45fb148c98ec6ef655d57ffd9f322f76ee867d94",
+    "render": "v3_retainer_step_0.6mm_6c0024df.jpg",
+    "dims": [
+      88.80000305175781,
+      87.19999694824219,
+      2.799999952316284
+    ],
+    "triangles": 1746
+  },
+  {
+    "version": "V3",
+    "archive": "Thermo_V3_Fit_Stops.zip",
+    "path": "STL/retainer_step_0.7mm.stl",
+    "sha256": "360f0e3b382fb856dadfac09ec8e1dfd1be137198ac09293281d47ab103e3c45",
+    "render": "v3_retainer_step_0.7mm_360f0e3b.jpg",
+    "dims": [
+      88.80000305175781,
+      87.19999694824219,
+      2.9000000953674316
+    ],
+    "triangles": 1746
+  }
+]
