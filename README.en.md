@@ -1,5 +1,7 @@
 # THERMO · Thermo DEMO
 
+**[Current complete print table: V3.5 + experimental track/detent LAB (RU)](hardware/parts-gallery/PRINT_CURRENT_RU.md)** — one ZIP; mechanical only, no functioning encoder claim.
+
 [Illustrated catalog of every STL (RU)](hardware/parts-gallery/README.md) · rendered from the actual meshes.
 
 [🇷🇺 Русский](README.md) | 🇬🇧 **English**
