@@ -61,13 +61,17 @@ THERMO is conceived as a compact hydronic heating monitor: view pipe temperature
 
 ## What could be added
 
+The current nightly firmware already supports two DS18B20 probes. An optional local read-only MQTT/Telegram companion for readings, charts and alerts has been prototyped, but has not been tested with a live broker or Telegram and is not included in this release. Local alerts do not depend on it.
+
 - **Two external DS18B20 probes** on the supply and return pipes to observe heating and the temperature difference. Accuracy, attachment and calibration must be verified before use; an external contact probe measures pipe surface temperature.
 - **Temperature and event history** for analyzing heating cycles and identifying unusual changes.
 - **Approved pellet boiler integration:** a future version could receive burner status and, when permitted by the manufacturer, issue requests to change the operating mode or pellet feed demand via the manufacturer's supported automation interface. This would require separate development, qualified verification and all independent boiler safeguards to remain in place. Direct control of the auger or burner, or bypassing safety systems, is not intended.
 
 > **Important:** this is an interface demonstration, not a safety device or a boiler controller. Do not connect it to gas automation, fuel feed mechanisms or mains circuits, and do not place its plastic enclosure next to hot surfaces. Concept illustrations are not wiring instructions.
 
-## V3 enclosure and assembly (historical)
+## V3 enclosure and assembly
+
+*Historical H88 revision; use V3.4 above for a new build.*
 
 A printable 114 × 88 mm enclosure with a marked rotary ring and a hidden removable retainer. Models are available for trial printing.
 
