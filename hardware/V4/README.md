@@ -1,8 +1,8 @@
-# ТЕРМО — V4 · пронумерованный комплект для печати
+# ТЕРМО — V4.1 · пронумерованный комплект для печати
 
-**[Скачать все актуальные STL одним ZIP](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/THERMO_V4_NUMBERED_PRINT_KIT.zip)** · [SHA-256](SHA256SUMS.txt) · [Манифест соответствия прежним STL](MANIFEST.json)
+**[Скачать все актуальные STL одним ZIP](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/THERMO_V4_1_NUMBERED_PRINT_KIT.zip)** · [SHA-256](SHA256SUMS_V4_1.txt) · [Манифест соответствия прежним STL](MANIFEST_V4_1.json)
 
-> V4 — новая организация комплекта, **не новая геометрия**. Все 14 рабочих STL побайтно совпадают с проверенными V3.5 + механическим LAB. Старые архивы не изменены; физическая примерка и ресурс LAB ещё не подтверждены.
+> V4.1 — актуальное исправление только детали 06: внутреннее окно Ø33,5 мм вместо Ø39,4. Наружный Ø42,6, высота 23,2, уши и стойки детента сохранены. Остальные 13 STL побайтно совпадают с V4. [Предыдущий V4 ZIP с окном Ø39,4](THERMO_V4_NUMBERED_PRINT_KIT.zip) сохранён для истории; для текущей печати берите V4.1. Физическая примерка и ресурс LAB ещё не подтверждены.
 
 **08 деталей LAB:** 01–08 по одному экземпляру. **Обычный корпус (без опытной трещотки):** 01–05 + 09 (шесть деталей). Не печатать 06–08 и 09 для одной сборки. 10–12 опциональны. 13–14 — пробники, их печатать первыми. Нижняя папка CAD_reference_do_not_print внутри ZIP нужна исключительно для воспроизводимости исходников; STL без номера из неё не печатать.
 
@@ -15,7 +15,7 @@
 | **03**<br>![03: Поворотное кольцо SERVICE](../parts-gallery/images/v3_5_ring_service_d9d29db2.jpg) | **Поворотное кольцо SERVICE**<br>БАЗА | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/03_ring_service.stl)<br>`STL/03_ring_service.stl` |
 | **04**<br>![04: Внутренний стопор кольца](../parts-gallery/images/v3_5_retainer_v3_1_r44p5_222b42e5.jpg) | **Внутренний стопор кольца**<br>БАЗА | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/04_retainer_V3_1_R44p5.stl)<br>`STL/04_retainer_V3_1_R44p5.stl` |
 | **05**<br>![05: Носитель GC9A01](../parts-gallery/images/v3_5_carrier_gc9a01_demo_d6ae65f9.jpg) | **Носитель GC9A01**<br>БАЗА | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/05_carrier_gc9a01_demo.stl)<br>`STL/05_carrier_gc9a01_demo.stl` |
-| **06**<br>![06: Окантовка LCD с креплением лепестка](../parts-gallery/images/trim_V3_5_detent_LAB.jpg) | **Окантовка LCD с креплением лепестка**<br>LAB | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/06_trim_V3_5_detent_LAB.stl)<br>`STL/06_trim_V3_5_detent_LAB.stl` |
+| **06**<br>![06: Окантовка LCD Ø33,5](images/06_trim_V3_5_detent_LAB_33p5.jpg) | **Окантовка LCD Ø33,5 с креплением лепестка**<br>LAB | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/06_trim_V3_5_detent_LAB_33p5.stl)<br>`STL/06_trim_V3_5_detent_LAB_33p5.stl` |
 | **07**<br>![07: Оптическая дорожка: 24 прорези, 24 выемки](../parts-gallery/images/track_V3_5_LAB.jpg) | **Оптическая дорожка: 24 прорези, 24 выемки**<br>LAB | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/07_track_V3_5_LAB.stl)<br>`STL/07_track_V3_5_LAB.stl` |
 | **08**<br>![08: Упругий лепесток (трещотка)](../parts-gallery/images/detent_V3_5_LAB.jpg) | **Упругий лепесток (трещотка)**<br>LAB | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/08_detent_V3_5_LAB.stl)<br>`STL/08_detent_V3_5_LAB.stl` |
 | **09**<br>![09: Обычная окантовка (альтернатива 06–08)](../parts-gallery/images/v3_5_trim_v3_2_h23p2_713f5d6c.jpg) | **Обычная окантовка (альтернатива 06–08)**<br>АЛЬТЕРНАТИВА | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/09_trim_V3_2_H23p2.stl)<br>`STL/09_trim_V3_2_H23p2.stl` |
@@ -25,7 +25,7 @@
 | **13**<br>![13: Пробник посадки ESP и гнезда DC](../parts-gallery/images/v3_5_fit_coupon_esp_dc_v3_5_29mm_887c4fc8.jpg) | **Пробник посадки ESP и гнезда DC**<br>ПРОБА | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/13_fit_coupon_ESP_DC_V3_5_29mm.stl)<br>`STL/13_fit_coupon_ESP_DC_V3_5_29mm.stl` |
 | **14**<br>![14: Пробник посадки DC/DC](../parts-gallery/images/v3_5_fit_coupon_dcdc_v3_5_18x12mm_8144faa7.jpg) | **Пробник посадки DC/DC**<br>ПРОБА | [**Скачать STL**](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/V4/STL/14_fit_coupon_DCDC_V3_5_18x12mm.stl)<br>`STL/14_fit_coupon_DCDC_V3_5_18x12mm.stl` |
 
-**Оригинальное имя STL на рендере отличается только добавленным номером файла.** Рендеры построены непосредственно из фактических моделей, без изменения геометрии. Прямые ссылки ведут на соответствующие отдельные STL; если браузер показывает ASCII STL текстом, используйте «Сохранить ссылку как…».
+**Для детали 06 используйте только имя с суффиксом `_33p5`.** Старый 06 без суффикса — исторический, не печатать для текущего окна. У остальных деталей имя на CAD-рендере отличается только добавленным номером файла. Номинальный Ø33,5 оставляет 0,5 мм с каждой стороны для измеренной активной зоны около Ø32,5; угол обзора и центрирование физически проверить. Обычная 09 не изменена. Рендеры построены непосредственно из фактических моделей, без изменения геометрии. Прямые ссылки ведут на соответствующие отдельные STL; если браузер показывает ASCII STL текстом, используйте «Сохранить ссылку как…».
 
 ### Важно для механического LAB
 - № 06 вместо № 09. № 07 крепится к уже напечатанному № 03 тремя потайными M2×4 (головка Ø≤3,8 мм, выступ ≤0,1 мм). № 08 крепится двумя низкопрофильными M2×4 (головка Ø≤3,8, высота ≤1,5). Фактическую длину проверять.
@@ -33,4 +33,4 @@
 - Настенные HOLD и старые H88 исключены из печатного набора. История и ограничения сохранены в [предыдущем комплекте](../parts-gallery/PRINT_CURRENT_RU.md).
 - Внешнее изолированное питание 12 В; проверенный 12→3,3 В регулятор для логики, отдельная 12 В ветвь зуммера. Не подключать 12 В напрямую к ESP. Физические проверки обязательны.
 
-Подробнее: [инструкция LAB](../parts-gallery/LAB_README_RU.md) · [проверки](../parts-gallery/LAB_CHECKS.txt) · [архивные галереи](../parts-gallery/README.md).
+Подробнее: [инструкция LAB](../parts-gallery/LAB_README_RU.md) · [проверки V4.1](CHECKS_V4_1.txt) · [проверки LAB](../parts-gallery/LAB_CHECKS.txt) · [архивные галереи](../parts-gallery/README.md).
