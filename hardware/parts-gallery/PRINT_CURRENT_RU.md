@@ -1,10 +1,12 @@
-# ТЕРМО V3.5 — единый актуальный список деталей для печати
+# ТЕРМО V3.5 — архив печатного комплекта LAB
 
-**[Скачать ОДИН комплект ZIP: BASE + пробники + опции + LAB трека и трещотки](THERMO_V3_5_COMPLETE_PRINT_LAB.zip)** · [Инструкция LAB](LAB_README_RU.md) · [CAD-проверки](LAB_CHECKS.txt)
+> **Для новой печати используйте [актуальную таблицу V4.1](../V4/README.md).** Ниже сохранён исторический комплект: прежний неусиленный задник и старое окно LAB. Не скачивайте его для текущей сборки.
+
+**[Архивный ZIP: BASE + пробники + опции + LAB трека и трещотки](THERMO_V3_5_COMPLETE_PRINT_LAB.zip)** · [Инструкция LAB](LAB_README_RU.md) · [CAD-проверки](LAB_CHECKS.txt)
 Каждая разрешённая строка содержит прямую ссылку **«Скачать STL»** на отдельный файл из этого же проверенного комплекта: скачивание ZIP теперь необязательно. Если браузер показывает текстовый STL вместо загрузки, используйте «Сохранить ссылку как…» без смены расширения. Строки HOLD и старые референсы намеренно без ссылок для печати. Все индивидуальные файлы совпадают побайтно с ZIP.
 
 
-Базовая актуальная сборка H94: **6 деталей ×1**. Если испытываете оптический диск и щелчки, оставьте пять общих BASE, замените обычную trim на LAB-окантовку и добавьте LAB-диск и лепесток: **8 деталей**, не включая пробники и опции. Уже напечатанное кольцо менять не надо. Корпус V3.5, его прошивка и прежние архивы сохранены.
+Базовая сборка H94 в архивной ревизии: **6 деталей ×1**. Если испытываете оптический диск и щелчки, оставьте пять общих BASE, замените обычную trim на LAB-окантовку и добавьте LAB-диск и лепесток: **8 деталей**, не включая пробники и опции. Уже напечатанное кольцо менять не надо. Корпус V3.5, его прошивка и прежние архивы сохранены.
 
 **LAB НЕ рабочий энкодер.** Цифровые проверки геометрии прошли, но оптопары, проводка, усилие, физическое вращение и ресурс не испытаны. Текущая прошивка этот энкодер не поддерживает. Сначала проверять без питания; в случае любого заедания снять LAB, вернуться к базовой сборке. Не смешивать H88 и H94.
 
@@ -12,7 +14,7 @@
 |---|---|---|
 | [![fit_coupon_ESP_DC_V3_5_29mm.stl](images/v3_5_fit_coupon_esp_dc_v3_5_29mm_887c4fc8.jpg)](images/v3_5_fit_coupon_esp_dc_v3_5_29mm_887c4fc8.jpg) | **ПРОБА / 1**<br>Посадка ESP 29 мм, USB и шайба DC. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/FIT_COUPONS/fit_coupon_ESP_DC_V3_5_29mm.stl)**<br>`FIT_COUPONS/fit_coupon_ESP_DC_V3_5_29mm.stl` |
 | [![fit_coupon_DCDC_V3_5_18x12mm.stl](images/v3_5_fit_coupon_dcdc_v3_5_18x12mm_8144faa7.jpg)](images/v3_5_fit_coupon_dcdc_v3_5_18x12mm_8144faa7.jpg) | **ПРОБА / 1**<br>Проверка места DC/DC 18×12 мм. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/FIT_COUPONS/fit_coupon_DCDC_V3_5_18x12mm.stl)**<br>`FIT_COUPONS/fit_coupon_DCDC_V3_5_18x12mm.stl` |
-| [![thermo_rear_V3_5_29mm_18x12.stl](images/v3_5_thermo_rear_v3_5_29mm_18x12_abab73e5.jpg)](images/v3_5_thermo_rear_v3_5_29mm_18x12_abab73e5.jpg) | **БАЗА / 1**<br>Актуальный задник V3.5, после пробников. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/BASE/thermo_rear_V3_5_29mm_18x12.stl)**<br>`BASE/thermo_rear_V3_5_29mm_18x12.stl` |
+| [![thermo_rear_V3_5_29mm_18x12.stl](images/v3_5_thermo_rear_v3_5_29mm_18x12_abab73e5.jpg)](images/v3_5_thermo_rear_v3_5_29mm_18x12_abab73e5.jpg) | **БАЗА / 1**<br>Исторический неусиленный задник V3.5; для новой печати — V4.1. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/BASE/thermo_rear_V3_5_29mm_18x12.stl)**<br>`BASE/thermo_rear_V3_5_29mm_18x12.stl` |
 | [![panel_service_V3_2_P44_H94.stl](images/v3_5_panel_service_v3_2_p44_h94_5637aacc.jpg)](images/v3_5_panel_service_v3_2_p44_h94_5637aacc.jpg) | **БАЗА / 1**<br>Лицевая панель H94. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/BASE/panel_service_V3_2_P44_H94.stl)**<br>`BASE/panel_service_V3_2_P44_H94.stl` |
 | [![ring_service.stl](images/v3_5_ring_service_d9d29db2.jpg)](images/v3_5_ring_service_d9d29db2.jpg) | **БАЗА / 1**<br>Поворотное кольцо. Уже напечатанное не менять; совместимо с LAB. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/BASE/ring_service.stl)**<br>`BASE/ring_service.stl` |
 | [![retainer_V3_1_R44p5.stl](images/v3_5_retainer_v3_1_r44p5_222b42e5.jpg)](images/v3_5_retainer_v3_1_r44p5_222b42e5.jpg) | **БАЗА / 1**<br>Внутренний стопор кольца, 3 винта M2. | **[Скачать STL](https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/hardware/parts-gallery/print-files/BASE/retainer_V3_1_R44p5.stl)**<br>`BASE/retainer_V3_1_R44p5.stl` |
