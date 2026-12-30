@@ -28,7 +28,11 @@
 
 The prototype demonstrates monitoring; the optical encoder, alarm checks, pipe-probe mounting and long-duration testing remain ahead. This is not a production-ready device or a boiler safety system.
 
-## Manual nightly test build 2.3.8-night — primary sensor and LCD search
+## Manual nightly test build 2.3.9-night — persistent LCD mapping
+
+[Release notes, BIN and exact relink](v2.3.9-night/README.md) · [Night manifest](night/manifest.json). Choose mapping 1–120, test the picture, explicitly save the verified mapping and SPI frequency. Reboot uses the saved speed; legacy records remain readable. ESP32-C3 compilation, web checks and exact relink passed. Physical reboot and 2.3.9 OTA testing remain pending. Night requires confirmation; Beta/Stable unchanged.
+
+## Previous manual nightly test build 2.3.8-night — primary sensor and LCD search
 
 [Release notes, BIN and exact relink](v2.3.8-night/README.md) · [Night manifest](night/manifest.json). Admin bench-only LCD search, 120 permutations of GPIO2–6, pause/stop and explicit mapping save. [Previous revision archived](v2.3.8-night/previous-before-lcd-search/README.md). A single supply DS18B20 is sufficient; optional return failure does not erase valid supply data. Delta requires both readings. Daylight palette retained; local runtime diagnostics added. Manual NIGHT confirmation only; alarm/fault blocks network update. Software and exact relink passed. OTA, LCD search and single-sensor readings were confirmed on the first prototype; remaining physical tests are pending.
 
