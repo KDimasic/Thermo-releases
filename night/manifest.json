@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.3.7-night",
+  "version": "2.3.8-night",
   "chip": "esp32c3",
-  "size": 1285104,
-  "sha256": "d5753b339671dc4ab0479d4c970c80b89fcbee5dca43dacba1730797568c97c7",
-  "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v2.3.7-night/Thermo_2_3_7-night_application.bin"
+  "size": 1287472,
+  "sha256": "6b2d8bda1d82ddd3e466bc801ef8f6d37c47a534113c118b523f944199e36447",
+  "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v2.3.8-night/Thermo_2_3_8-night_application.bin"
 }
