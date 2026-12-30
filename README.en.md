@@ -28,7 +28,11 @@
 
 The prototype demonstrates monitoring; the optical encoder, alarm checks, pipe-probe mounting and long-duration testing remain ahead. This is not a production-ready device or a boiler safety system.
 
-## Manual nightly test build 2.3.9-night — persistent LCD mapping
+## Manual nightly test build 2.3.10-night — custom MQTT publications
+
+[Release notes, BIN and exact relink](v2.3.10-night/README.md) · [Night manifest](night/manifest.json). Nine independent publication switches and full topic names; return and delta may be disabled, alarm topic can feed an external smart-home gateway. Legacy prefix and credentials retained, TLS and telemetry-only design unchanged. CI, Chromium and exact relink passed; physical MQTT/NVS checks pending. Explicit Night confirmation only; Beta/Stable unchanged.
+
+## Previous manual nightly test build 2.3.9-night — persistent LCD mapping
 
 [Release notes, BIN and exact relink](v2.3.9-night/README.md) · [Night manifest](night/manifest.json). Choose mapping 1–120, test the picture, explicitly save the verified mapping and SPI frequency. Reboot uses the saved speed; legacy records remain readable. ESP32-C3 compilation, web checks and exact relink passed. Physical reboot and 2.3.9 OTA testing remain pending. Night requires confirmation; Beta/Stable unchanged.
 
