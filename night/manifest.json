@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "2.3.8-night",
   "chip": "esp32c3",
-  "size": 1287472,
-  "sha256": "6b2d8bda1d82ddd3e466bc801ef8f6d37c47a534113c118b523f944199e36447",
+  "size": 1296256,
+  "sha256": "11c1f8259f1da5b2ffe084ffaea1b05c330cbc8880de723a0e46f82d40727f6a",
   "url": "https://raw.githubusercontent.com/KDimasic/Thermo-releases/main/v2.3.8-night/Thermo_2_3_8-night_application.bin"
 }
