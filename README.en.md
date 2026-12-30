@@ -22,7 +22,11 @@
 
 [Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v22-beta)
 
-## Manual nightly test build 2.3.7-night — daylight palette
+## Manual nightly test build 2.3.8-night — one primary sensor
+
+[Release notes, BIN and exact relink](v2.3.8-night/README.md) · [Night manifest](night/manifest.json). A single supply DS18B20 is sufficient; optional return failure does not erase valid supply data. Delta requires both readings. Daylight palette retained; local runtime diagnostics added. Manual NIGHT confirmation only; alarm/fault blocks network update. Software and exact relink passed; physical verification pending.
+
+## Previous manual nightly test build 2.3.7-night — daylight palette
 
 [Release notes, BIN and exact relink](v2.3.7-night/README.md) · [Night manifest](night/manifest.json). Warm green/brown daylight woodland for snowless winter and late autumn, subtle evergreen accents in snowy winter. Night scenes and snow mask unchanged. Explicit Night confirmation only; Beta/Stable unchanged. Software/OTA and exact relink passed, physical verification pending.
 
@@ -87,7 +91,7 @@ THERMO is conceived as a compact hydronic heating monitor: view pipe temperature
 
 ## What could be added
 
-The current nightly firmware already supports two DS18B20 probes. An optional local read-only MQTT/Telegram companion for readings, charts and alerts has been prototyped, but has not been tested with a live broker or Telegram and is not included in this release. Local alerts do not depend on it.
+The current nightly firmware supports one primary DS18B20 and an optional second probe. An optional local read-only MQTT/Telegram companion for readings, charts and alerts has been prototyped, but has not been tested with a live broker or Telegram and is not included in this release. Local alerts do not depend on it.
 
 - **Two external DS18B20 probes** on the supply and return pipes to observe heating and the temperature difference. Accuracy, attachment and calibration must be verified before use; an external contact probe measures pipe surface temperature.
 - **Temperature and event history** for analyzing heating cycles and identifying unusual changes.
