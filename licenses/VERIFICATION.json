@@ -1,0 +1,121 @@
+{
+  "v1.5": {
+    "original_bytes": 932560,
+    "original_sha256": "e98bca6aee673f8dc931224e9f06db6f408b25498f4608d8542474486db6c31b",
+    "relinked_sha256": "1b3a52b05e2048f0c2eb8321e811fac407b7f8c5b5ee13cb6787ba3b06acfdf9",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0b0020",
+        "count": 31,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash. Two non-public unused historical debug path strings were redacted in archive with equal-length replacement; verified loaded segments."
+  },
+  "v1.7": {
+    "original_bytes": 1103696,
+    "original_sha256": "4a4d8c6ddd86d66615abf515f509469d771b1d513fce9ae6bf80ee1afbf2a65b",
+    "relinked_sha256": "a8b23260adcc97db509c52d1146afe30d5b7e80ac1321253b771751e270a9cde",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0c0020",
+        "count": 32,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash."
+  },
+  "v1.8": {
+    "original_bytes": 1136432,
+    "original_sha256": "69e881b06dbf47501c20a6166755b7f46ddcda883b7255d01e9bdde3cda8e3e5",
+    "relinked_sha256": "c3fc7c18586b4c75458e15620ca807a4f5b45f26e40f896a21eed49bb28bc8b3",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0d0020",
+        "count": 32,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash."
+  },
+  "v1.9": {
+    "original_bytes": 1152768,
+    "original_sha256": "5e613b33734ae54845360adc1bae732842c9e344c542ebd815802b1253c53a43",
+    "relinked_sha256": "079c6369b17356bdc42b5722a50fea58feb1f97532a1502768c2974a42584907",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0d0020",
+        "count": 32,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash."
+  },
+  "v2.0": {
+    "original_bytes": 1157392,
+    "original_sha256": "b346992586bb51f24b320817ab6fe69fb43cb8fcdd009bace3168513260942e5",
+    "relinked_sha256": "14dcd825bfe570e7232666f7eb894fb67082631977d220955d12bcd8ea4d0af8",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0d0020",
+        "count": 32,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash."
+  },
+  "v2.1": {
+    "original_bytes": 1165792,
+    "original_sha256": "5af4520e93fd7c0b5e36ad7ef150462f41e00bb0a56b34f67878f117087eb509",
+    "relinked_sha256": "15cdc1d6aaa3b70c7e247a46331e24247b0546dca7af073ee31438b22b60d472",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0d0020",
+        "count": 32,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash."
+  },
+  "v2.2": {
+    "original_bytes": 1227664,
+    "original_sha256": "4feae66b093643ced61de28c6c0683ea3f19520e132da3f6ec9ab1c40b303087",
+    "relinked_sha256": "0c7e38c1cc4841c99d609ae78c72850a96c0f38349a45978a70a4fcee318381b",
+    "loaded_segment_differences": [
+      {
+        "segment_index": 0,
+        "address": "0x3c0d0020",
+        "count": 32,
+        "min_offset": 144,
+        "max_offset": 175
+      }
+    ],
+    "header_and_segment_layout_equal": true,
+    "exact_binary_match": false,
+    "note": "Only embedded ELF SHA-256 differs within loaded segments; dependent image checksum/hash also differ; no physical flash."
+  }
+}

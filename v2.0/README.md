@@ -25,3 +25,7 @@ From 1.9 beta: administrator → Updates → test channel → check → confirm 
 - [BIN](Thermo_DEMO_v2_0_application.bin) · [Test channel manifest](../manifest.json)
 
 Third-party components retain their own licensing terms; original project materials do not replace those terms.
+
+## Сторонние лицензии и перелинковка / Third-party licensing and relinking
+
+[Сторонние исходники, лицензии и инструкция / source, notices and instructions](../licenses/README.md) · [Комплект объектов v2.0 / relink materials](../licenses/Thermo_v2.0_Historical_Relink.zip). Проверены загружаемые сегменты: различается только встроенный ELF SHA-256, полный BIN не идентичен. Оригинальный исторический BIN сохранён без изменений.
