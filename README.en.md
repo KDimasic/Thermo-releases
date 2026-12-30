@@ -22,9 +22,15 @@
 
 [Features](#what-the-demo-can-do) · [Roadmap](#what-could-be-added) · [3D models and assembly](#v3-enclosure-and-assembly) · [Firmware](#firmware-v22-beta)
 
+## 31 December 2026, 00:25 (Minsk) — first working prototype
+
+**THERMO is working in its assembled enclosure!** The ESP32-C3, round GC9A01 display and a single DS18B20 have produced their first real temperature readings together. A bench test warming the probe showed 34.6–35.8 °C. This marks the transition from simulation to a physical device.
+
+The prototype demonstrates monitoring; the optical encoder, alarm checks, pipe-probe mounting and long-duration testing remain ahead. This is not a production-ready device or a boiler safety system.
+
 ## Manual nightly test build 2.3.8-night — primary sensor and LCD search
 
-[Release notes, BIN and exact relink](v2.3.8-night/README.md) · [Night manifest](night/manifest.json). Admin bench-only LCD search, 120 permutations of GPIO2–6, pause/stop and explicit mapping save. [Previous revision archived](v2.3.8-night/previous-before-lcd-search/README.md). A single supply DS18B20 is sufficient; optional return failure does not erase valid supply data. Delta requires both readings. Daylight palette retained; local runtime diagnostics added. Manual NIGHT confirmation only; alarm/fault blocks network update. Software and exact relink passed; physical verification pending.
+[Release notes, BIN and exact relink](v2.3.8-night/README.md) · [Night manifest](night/manifest.json). Admin bench-only LCD search, 120 permutations of GPIO2–6, pause/stop and explicit mapping save. [Previous revision archived](v2.3.8-night/previous-before-lcd-search/README.md). A single supply DS18B20 is sufficient; optional return failure does not erase valid supply data. Delta requires both readings. Daylight palette retained; local runtime diagnostics added. Manual NIGHT confirmation only; alarm/fault blocks network update. Software and exact relink passed. OTA, LCD search and single-sensor readings were confirmed on the first prototype; remaining physical tests are pending.
 
 ## Previous manual nightly test build 2.3.7-night — daylight palette
 
