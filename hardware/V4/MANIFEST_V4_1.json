@@ -3,11 +3,13 @@
     "number": 1,
     "path": "STL/01_thermo_rear_V3_5_29mm_18x12.stl",
     "original": "BASE/thermo_rear_V3_5_29mm_18x12.stl",
-    "title": "Задняя ванна V3.5",
+    "title": "Задняя ванна V3.5, усиленная",
     "status": "БАЗА",
-    "sha256": "abab73e552a5ce5d0dde72e4310d1c98181745570b9a7c18d4f7993daca895bc",
-    "git_blob": "801cdc8eb8638760d4002fa4abd7cb9fddf2e854",
-    "size": 266084
+    "sha256": "8dbfb17e7a7bc1a8242957762643fa81b4a2a982f4c4e45be926a26a7539c368",
+    "git_blob": "cf39a97e0eb0b78367324c928caaac723efcc0f7",
+    "size": 395484,
+    "previous_sha256": "abab73e552a5ce5d0dde72e4310d1c98181745570b9a7c18d4f7993daca895bc",
+    "revision_note": "V4.1: усиление задней ванны 30.12.2026 без смены имени и версии; прежний STL — вход нового CAD в архиве."
   },
   {
     "number": 2,
