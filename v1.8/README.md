@@ -16,3 +16,7 @@
 [Application BIN](Thermo_DEMO_v1_8_application.bin) · [Manifest](../manifest.json)
 
 No automatic installation, no gas control. All pipe temperatures are simulated. Physical weather/TLS/LCD operation is pending controlled testing; not a safety device. SHA-256 verifies integrity, not an independent developer signature.
+
+## Сторонние лицензии и перелинковка / Third-party licensing and relinking
+
+[Сторонние исходники, лицензии и инструкция / source, notices and instructions](../licenses/README.md) · [Комплект объектов v1.8 / relink materials](../licenses/Thermo_v1.8_Historical_Relink.zip). Проверены загружаемые сегменты: различается только встроенный ELF SHA-256, полный BIN не идентичен. Оригинальный исторический BIN сохранён без изменений.
