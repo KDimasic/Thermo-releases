@@ -28,7 +28,11 @@
 
 The prototype demonstrates monitoring; the optical encoder, alarm checks, pipe-probe mounting and long-duration testing remain ahead. This is not a production-ready device or a boiler safety system.
 
-## Manual nightly test build 2.3.10-night — custom MQTT publications
+## Manual nightly test build 2.3.11-night — routed LAN access
+
+[Release notes, BIN and exact relink](v2.3.11-night/README.md) · [Night manifest](night/manifest.json). Individually opt in admin and viewer access from an explicit private IPv4 CIDR or all RFC1918 private networks. Disabled by default; operator, initial commissioning and firmware updates stay local. Lossless gzip web interface leaves 76,848 bytes of OTA capacity. CI, Chromium and exact relink passed; physical routing and OTA still pending.
+
+## Previous manual nightly test build 2.3.10-night — custom MQTT publications
 
 [Release notes, BIN and exact relink](v2.3.10-night/README.md) · [Night manifest](night/manifest.json). Nine independent publication switches and full topic names; return and delta may be disabled, alarm topic can feed an external smart-home gateway. Legacy prefix and credentials retained, TLS and telemetry-only design unchanged. CI, Chromium and exact relink passed; physical MQTT/NVS checks pending. Explicit Night confirmation only; Beta/Stable unchanged.
 
